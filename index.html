@@ -109,11 +109,11 @@
       <div class="lang-grid" id="tier2"></div>
     </div>
     <div class="tier-section">
-      <div class="tier-header"><span>Tier 3 — Standard markets</span><span>$32 / min</span></div>
+      <div class="tier-header"><span>Tier 3 — Standard markets</span><span>$34 / min</span></div>
       <div class="lang-grid" id="tier3"></div>
     </div>
     <div class="tier-section">
-      <div class="tier-header"><span>Tier 4 — Growth markets</span><span>$24 / min</span></div>
+      <div class="tier-header"><span>Tier 4 — Growth markets</span><span>$26 / min</span></div>
       <div class="lang-grid" id="tier4"></div>
     </div>
   </div>
@@ -173,43 +173,51 @@
 const LANGUAGES = [
   { name: "English (US/UK)", tier: 1, rate: 53 },
   { name: "French", tier: 1, rate: 53 },
-  { name: "German", tier: 1, rate: 53 },
   { name: "Italian", tier: 1, rate: 53 },
+  { name: "German", tier: 1, rate: 53 },
   { name: "Dutch", tier: 1, rate: 53 },
   { name: "Norwegian", tier: 1, rate: 53 },
   { name: "Swedish", tier: 1, rate: 53 },
-  { name: "Arabic", tier: 2, rate: 44 },
+  { name: "Danish", tier: 1, rate: 53 },
+  { name: "Finnish", tier: 1, rate: 53 },
   { name: "Japanese", tier: 2, rate: 44 },
   { name: "Korean", tier: 2, rate: 44 },
   { name: "Mandarin Chinese", tier: 2, rate: 44 },
-  { name: "Chinese (Traditional)", tier: 2, rate: 44 },
+  { name: "Mandarin Chinese (Taiwan)", tier: 2, rate: 44 },
+  { name: "Cantonese", tier: 2, rate: 44 },
+  { name: "Arabic", tier: 2, rate: 44 },
   { name: "Hebrew", tier: 2, rate: 44 },
-  { name: "Portuguese (Brazilian)", tier: 3, rate: 32 },
-  { name: "Spanish (Latin American)", tier: 3, rate: 32 },
-  { name: "Turkish", tier: 3, rate: 32 },
-  { name: "Polish", tier: 3, rate: 32 },
-  { name: "Romanian", tier: 3, rate: 32 },
-  { name: "Filipino (Tagalog)", tier: 4, rate: 24 },
-  { name: "Hindi", tier: 4, rate: 24 },
-  { name: "Indonesian (Bahasa)", tier: 4, rate: 24 },
-  { name: "Malay", tier: 4, rate: 24 },
-  { name: "Thai", tier: 4, rate: 24 },
-  { name: "Vietnamese", tier: 4, rate: 24 },
-  { name: "Bengali", tier: 4, rate: 24 },
-  { name: "Farsi", tier: 4, rate: 24 },
-  { name: "Hungarian", tier: 4, rate: 24 },
-  { name: "Javanese", tier: 4, rate: 24 },
-  { name: "Kazakh", tier: 4, rate: 24 },
-  { name: "Malayalam", tier: 4, rate: 24 },
-  { name: "Marathi", tier: 4, rate: 24 },
-  { name: "Punjabi", tier: 4, rate: 24 },
-  { name: "Russian", tier: 4, rate: 24 },
-  { name: "Sundanese", tier: 4, rate: 24 },
-  { name: "Swahili", tier: 4, rate: 24 },
-  { name: "Tamil", tier: 4, rate: 24 },
-  { name: "Telugu", tier: 4, rate: 24 },
-  { name: "Ukrainian", tier: 4, rate: 24 },
-  { name: "Urdu", tier: 4, rate: 24 },
+  { name: "Spanish (Latin American)", tier: 3, rate: 34 },
+  { name: "Portuguese (Brazilian)", tier: 3, rate: 34 },
+  { name: "Turkish", tier: 3, rate: 34 },
+  { name: "Polish", tier: 3, rate: 34 },
+  { name: "Romanian", tier: 3, rate: 34 },
+  { name: "Greek", tier: 3, rate: 34 },
+  { name: "Czech", tier: 3, rate: 34 },
+  { name: "Hindi", tier: 4, rate: 26 },
+  { name: "Indonesian (Bahasa)", tier: 4, rate: 26 },
+  { name: "Filipino (Tagalog)", tier: 4, rate: 26 },
+  { name: "Thai", tier: 4, rate: 26 },
+  { name: "Vietnamese", tier: 4, rate: 26 },
+  { name: "Malay", tier: 4, rate: 26 },
+  { name: "Urdu", tier: 4, rate: 26 },
+  { name: "Bengali", tier: 4, rate: 26 },
+  { name: "Marathi", tier: 4, rate: 26 },
+  { name: "Punjabi", tier: 4, rate: 26 },
+  { name: "Tamil", tier: 4, rate: 26 },
+  { name: "Telugu", tier: 4, rate: 26 },
+  { name: "Kannada", tier: 4, rate: 26 },
+  { name: "Malayalam", tier: 4, rate: 26 },
+  { name: "Kazakh", tier: 4, rate: 26 },
+  { name: "Uzbek", tier: 4, rate: 26 },
+  { name: "Azerbaijani", tier: 4, rate: 26 },
+  { name: "Javanese", tier: 4, rate: 26 },
+  { name: "Sundanese", tier: 4, rate: 26 },
+  { name: "Hungarian", tier: 4, rate: 26 },
+  { name: "Ukrainian", tier: 4, rate: 26 },
+  { name: "Swahili", tier: 4, rate: 26 },
+  { name: "Russian", tier: 4, rate: 26 },
+  { name: "Farsi", tier: 4, rate: 26 },
 ];
 
 const tierClass = { 1: "t1", 2: "t2", 3: "t3", 4: "t4" };
