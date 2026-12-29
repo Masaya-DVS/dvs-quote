@@ -101,11 +101,11 @@
   <div class="card">
     <div class="card-title">Step 2 — Languages you’re interested in</div>
     <div class="tier-section">
-      <div class="tier-header"><span>Tier 1 — Premium markets</span><span>$53 / min</span></div>
+      <div class="tier-header"><span>Tier 1 — Premium markets</span><span>$48 / min</span></div>
       <div class="lang-grid" id="tier1"></div>
     </div>
     <div class="tier-section">
-      <div class="tier-header"><span>Tier 2 — High-value markets</span><span>$44 / min</span></div>
+      <div class="tier-header"><span>Tier 2 — High-value markets</span><span>$42 / min</span></div>
       <div class="lang-grid" id="tier2"></div>
     </div>
     <div class="tier-section">
@@ -116,15 +116,15 @@
       <div class="tier-header"><span>Tier 4 — Growth markets</span><span>$26 / min</span></div>
       <div class="lang-grid" id="tier4"></div>
     </div>
+    <p class="hint">These are our regular rates. When your month totals 60 minutes or more (video minutes × languages), our lower continuing rates apply to everything that month: $40 / $36 / $30 / $24 for Tiers 1 to 4. Enter your videos per month in Step 1 to see it.</p>
     <p class="hint" style="margin-top:0.5rem">Don’t see your language? Other languages are available on request — contact us at <a href="mailto:info@diversityvoicestudio.com">info@diversityvoicestudio.com</a>.</p>
   </div>
 
   <div class="card">
-    <div class="card-title">Step 3 — Subtitles (optional)</div>
-    <label class="sub-option"><input type="radio" name="subs" value="0" data-name="No Subtitles" checked><span class="sub-text"><span class="sub-name">No Subtitles</span><span class="sub-desc" style="display:block">Dubbed audio only.</span></span><span class="sub-price">Free</span></label>
-    <label class="sub-option"><input type="radio" name="subs" value="2" data-name="Script-Based Subtitles"><span class="sub-text"><span class="sub-name">Script-Based Subtitles</span><span class="sub-desc" style="display:block">Made from the localized script our voice actors record from. The wording may differ slightly from the dubbed audio, but the meaning stays the same.</span></span><span class="sub-price">$2 / min</span></label>
-    <label class="sub-option"><input type="radio" name="subs" value="6" data-name="Dub-Matched Subtitles"><span class="sub-text"><span class="sub-name">Dub-Matched Subtitles</span><span class="sub-desc" style="display:block">Match the dubbed audio word for word.</span></span><span class="sub-price">$6 / min</span></label>
-    <p class="hint">Subtitles are delivered as one SRT file per language and apply to every language you select. Prices are per minute of finished video, per language.</p>
+    <div class="card-title">Step 3 — Subtitles</div>
+    <label class="sub-option"><input type="radio" name="subs" value="0" data-name="Script-Based Subtitles (included)" checked><span class="sub-text"><span class="sub-name">Script-Based Subtitles</span><span class="sub-desc" style="display:block">Made from the localized script our voice actors record from. The wording may differ slightly from the dubbed audio, but the meaning stays the same.</span></span><span class="sub-price">Included</span></label>
+    <label class="sub-option"><input type="radio" name="subs" value="6" data-name="Dub-Matched Subtitles"><span class="sub-text"><span class="sub-name">Dub-Matched Subtitles</span><span class="sub-desc" style="display:block">Match the dubbed audio word for word.</span></span><span class="sub-price">+$6 / min</span></label>
+    <p class="hint">Subtitles are delivered as one SRT file per language and apply to every language you select. The Dub-Matched price is per minute of finished video, per language, and replaces the included subtitles.</p>
   </div>
 
   <div class="card">
@@ -135,16 +135,16 @@
       <div class="metric"><div class="metric-label">Estimated monthly cost</div><div class="metric-value" id="monthly">—</div></div>
     </div>
     <div class="min-warning" id="len-hint">Enter your typical video length in Step 1 to see your estimate.</div>
-    <div class="min-warning" id="min-warning">The minimum is $400 per video. Your estimate has been adjusted to reflect the minimum.</div>
+    <div class="min-warning" id="min-warning">The minimum is $300 per project. Your estimate has been adjusted to reflect the minimum.</div>
+    <div class="min-warning" id="cont-note" style="color:#27500A;background:#EAF3DE;border-color:#C5DDA8"></div>
     <div class="payment-row"><span class="payment-label">Dubbing per video</span><span class="payment-amount" id="dub-total">$0</span></div>
     <div class="payment-row"><span class="payment-label">Subtitles per video</span><span class="payment-amount" id="sub-total">$0</span></div>
     <div class="payment-row"><span class="payment-label">Deposit per video (50%)</span><span class="payment-amount" id="deposit">$0</span></div>
     <div class="payment-row"><span class="payment-label">Balance per video on delivery — Net 15 (50%)</span><span class="payment-amount" id="balance">$0</span></div>
     <p class="note">
       This is an estimate. DVS will confirm your final quote after reviewing your content.<br><br>
-      Each video is quoted and invoiced individually (50% deposit, balance Net 15, $400 minimum per video).<br><br>
-      Rates are per minute of finished video, per language. Rates include translation, cultural localization, professional human voice acting, and a fully mixed audio track.<br><br>
-      Subtitles are optional. Dub-Matched Subtitles replace Script-Based Subtitles (the two rates are not added together).<br><br>
+      To start, each video is invoiced with a 50% deposit and the balance Net 15 ($300 minimum per project). Once a month reaches 60 minutes or more with no late payments, the deposit is waived from the following month and you receive one invoice at the end of each month, due within 7 days.<br><br>
+      Rates are per minute of finished video, per language. Rates include translation, cultural localization, professional human voice acting, a fully mixed audio track, and script-based subtitles (SRT). Videos with 10 or more speakers are quoted individually.<br><br>
       Payment: deposit via Wise (preferred) or Mercury ACH. Please send your transfer confirmation screenshot together with your project materials — work begins upon receipt of confirmation.
     </p>
   </div>
@@ -172,18 +172,18 @@
 
 <script>
 const LANGUAGES = [
-  { name: "English (US)", tier: 1, rate: 53 },
-  { name: "French", tier: 1, rate: 53 },
-  { name: "German", tier: 1, rate: 53 },
-  { name: "Dutch (On Request)", tier: 1, rate: 53 },
-  { name: "Norwegian (On Request)", tier: 1, rate: 53 },
-  { name: "Swedish (On Request)", tier: 1, rate: 53 },
-  { name: "Japanese", tier: 2, rate: 44 },
-  { name: "Korean", tier: 2, rate: 44 },
-  { name: "Mandarin Chinese", tier: 2, rate: 44 },
-  { name: "Mandarin Chinese (Taiwan)", tier: 2, rate: 44 },
-  { name: "Cantonese Chinese", tier: 2, rate: 44 },
-  { name: "Italian", tier: 2, rate: 44 },
+  { name: "French", tier: 1, rate: 48 },
+  { name: "German", tier: 1, rate: 48 },
+  { name: "Dutch (On Request)", tier: 1, rate: 48 },
+  { name: "Norwegian (On Request)", tier: 1, rate: 48 },
+  { name: "Swedish (On Request)", tier: 1, rate: 48 },
+  { name: "Japanese", tier: 2, rate: 42 },
+  { name: "Korean", tier: 2, rate: 42 },
+  { name: "Mandarin Chinese", tier: 2, rate: 42 },
+  { name: "Mandarin Chinese (Taiwan)", tier: 2, rate: 42 },
+  { name: "Cantonese Chinese", tier: 2, rate: 42 },
+  { name: "Italian", tier: 2, rate: 42 },
+  { name: "English (US)", tier: 3, rate: 34 },
   { name: "Spanish (Latin American)", tier: 3, rate: 34 },
   { name: "Portuguese (Brazilian)", tier: 3, rate: 34 },
   { name: "Turkish", tier: 3, rate: 34 },
@@ -215,6 +215,9 @@ const LANGUAGES = [
   { name: "Uzbek (On Request)", tier: 4, rate: 26 },
 ];
 
+const CONTINUING = { 1: 40, 2: 36, 3: 30, 4: 24 };
+const CONTINUING_MINUTES = 60;
+
 const tierClass = { 1: "t1", 2: "t2", 3: "t3", 4: "t4" };
 
 LANGUAGES.forEach((lang, i) => {
@@ -231,11 +234,18 @@ function calc() {
   const count = checked.length;
   let rawTotal = 0;
   let dubTotal = 0;
-  checked.forEach(cb => { dubTotal += LANGUAGES[parseInt(cb.dataset.idx)].rate * dur; });
+  const perMonth = parseInt(document.getElementById("per-month").value) || 0;
+  const continuing = dur * count * perMonth >= CONTINUING_MINUTES;
+  let regularDub = 0;
+  checked.forEach(cb => {
+    const lang = LANGUAGES[parseInt(cb.dataset.idx)];
+    regularDub += lang.rate * dur;
+    dubTotal += (continuing ? CONTINUING[lang.tier] : lang.rate) * dur;
+  });
   const subRate = parseFloat(document.querySelector("input[name='subs']:checked").value) || 0;
   const subTotal = subRate * dur * count;
   rawTotal = dubTotal + subTotal;
-  const MIN = 400;
+  const MIN = 300;
   const showMin = rawTotal > 0 && rawTotal < MIN;
   const total = rawTotal > 0 ? Math.max(rawTotal, MIN) : 0;
   const half = total / 2;
@@ -246,7 +256,9 @@ function calc() {
   document.getElementById("sub-total").textContent = fmt(subTotal);
   document.getElementById("deposit").textContent = fmt(half);
   document.getElementById("balance").textContent = fmt(half);
-  const perMonth = parseInt(document.getElementById("per-month").value) || 0;
+  const contNote = document.getElementById("cont-note");
+  contNote.style.display = continuing ? "block" : "none";
+  if (continuing) contNote.textContent = `Continuing rate applied: ${Math.round(dur * count * perMonth)} minutes in the month. At regular rates, dubbing would be ${fmt(regularDub)} per video.`;
   document.getElementById("monthly").textContent = (total > 0 && perMonth > 0) ? fmt(total * perMonth) : "—";
   document.getElementById("min-warning").style.display = showMin ? "block" : "none";
   document.getElementById("len-hint").style.display = (count > 0 && dur <= 0) ? "block" : "none";
@@ -264,7 +276,8 @@ function quoteSummary() {
     .map(cb => LANGUAGES[parseInt(cb.dataset.idx)]);
   return {
     dur, langs,
-    text: langs.map(l => `${l.name} (Tier ${l.tier}, $${l.rate}/min)`).join("\n"),
+    continuing: dur * langs.length * (parseInt(document.getElementById("per-month").value) || 0) >= CONTINUING_MINUTES,
+    text: langs.map(l => `${l.name} (Tier ${l.tier}, regular $${l.rate}/min, continuing $${CONTINUING[l.tier]}/min)`).join("\n"),
     subtitles: (() => { const r = document.querySelector("input[name='subs']:checked"); return r.dataset.name + (r.value !== "0" ? ` ($${r.value}/min per language)` : ""); })(),
     dubbing: document.getElementById("dub-total").textContent,
     subtotal: document.getElementById("sub-total").textContent,
@@ -297,6 +310,7 @@ document.getElementById("quote-form").addEventListener("submit", async function(
     message: document.getElementById("f-msg").value.trim(),
     typical_video_length_minutes: q.dur,
     videos_per_month: q.perMonth || "not specified",
+    rate_applied: q.continuing ? "Continuing (60+ minutes/month)" : "Regular",
     languages: q.text,
     subtitles: q.subtitles,
     dubbing_per_video: q.dubbing,
