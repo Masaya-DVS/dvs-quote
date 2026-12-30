@@ -116,7 +116,7 @@
       <div class="tier-header"><span>Tier 4 — Growth markets</span><span>$26 / min</span></div>
       <div class="lang-grid" id="tier4"></div>
     </div>
-    <p class="hint">These are our regular rates. When your month totals 60 minutes or more (video minutes × languages), our lower continuing rates apply to everything that month: $40 / $36 / $30 / $24 for Tiers 1 to 4. Enter your videos per month in Step 1 to see it.</p>
+    <p class="hint">These are our regular rates. Order two or more videos that total 60 minutes or more (video minutes × languages) in your first 30 days, and our lower continuing rates apply to all of them: $40 / $36 / $30 / $24 for Tiers 1 to 4. After that, they apply to any month of 60 minutes or more. Enter your videos per month in Step 1 to see it.</p>
     <p class="hint" style="margin-top:0.5rem">Don’t see your language? Other languages are available on request — contact us at <a href="mailto:info@diversityvoicestudio.com">info@diversityvoicestudio.com</a>.</p>
   </div>
 
@@ -143,7 +143,7 @@
     <div class="payment-row"><span class="payment-label">Balance per video on delivery — Net 15 (50%)</span><span class="payment-amount" id="balance">$0</span></div>
     <p class="note">
       This is an estimate. DVS will confirm your final quote after reviewing your content.<br><br>
-      To start, each video is invoiced with a 50% deposit and the balance Net 15 ($300 minimum per project). After your first 30 days, if all payments have been on time, there is no deposit and you receive one invoice at the end of each month, due within 7 days.<br><br>
+      To start, each video is invoiced with a 50% deposit and the balance Net 15 ($300 minimum per project). If you reach the continuing rate in your first 30 days and all payments have been on time, there is no deposit after that and you receive one invoice at the end of each month, due within 7 days.<br><br>
       Rates are per minute of finished video, per language. Rates include translation, cultural localization, professional human voice acting, a fully mixed audio track, and script-based subtitles (SRT). Videos with 10 or more speakers are quoted individually.<br><br>
       Payment: deposit via Wise (preferred) or Mercury ACH. Please send your transfer confirmation screenshot together with your project materials — work begins upon receipt of confirmation.
     </p>
@@ -217,6 +217,7 @@ const LANGUAGES = [
 
 const CONTINUING = { 1: 40, 2: 36, 3: 30, 4: 24 };
 const CONTINUING_MINUTES = 60;
+const CONTINUING_MIN_VIDEOS = 2;
 
 const tierClass = { 1: "t1", 2: "t2", 3: "t3", 4: "t4" };
 
@@ -235,7 +236,7 @@ function calc() {
   let rawTotal = 0;
   let dubTotal = 0;
   const perMonth = parseInt(document.getElementById("per-month").value) || 0;
-  const continuing = dur * count * perMonth >= CONTINUING_MINUTES;
+  const continuing = perMonth >= CONTINUING_MIN_VIDEOS && dur * count * perMonth >= CONTINUING_MINUTES;
   let regularDub = 0;
   checked.forEach(cb => {
     const lang = LANGUAGES[parseInt(cb.dataset.idx)];
@@ -276,7 +277,7 @@ function quoteSummary() {
     .map(cb => LANGUAGES[parseInt(cb.dataset.idx)]);
   return {
     dur, langs,
-    continuing: dur * langs.length * (parseInt(document.getElementById("per-month").value) || 0) >= CONTINUING_MINUTES,
+    continuing: (parseInt(document.getElementById("per-month").value) || 0) >= CONTINUING_MIN_VIDEOS && dur * langs.length * (parseInt(document.getElementById("per-month").value) || 0) >= CONTINUING_MINUTES,
     text: langs.map(l => `${l.name} (Tier ${l.tier}, regular $${l.rate}/min, continuing $${CONTINUING[l.tier]}/min)`).join("\n"),
     subtitles: (() => { const r = document.querySelector("input[name='subs']:checked"); return r.dataset.name + (r.value !== "0" ? ` ($${r.value}/min per language)` : ""); })(),
     dubbing: document.getElementById("dub-total").textContent,
@@ -310,7 +311,7 @@ document.getElementById("quote-form").addEventListener("submit", async function(
     message: document.getElementById("f-msg").value.trim(),
     typical_video_length_minutes: q.dur,
     videos_per_month: q.perMonth || "not specified",
-    rate_applied: q.continuing ? "Continuing (60+ minutes/month)" : "Regular",
+    rate_applied: q.continuing ? "Continuing (2+ videos, 60+ minutes/month)" : "Regular",
     languages: q.text,
     subtitles: q.subtitles,
     dubbing_per_video: q.dubbing,
